@@ -1,0 +1,11 @@
+{
+  "name": "testingdisini",
+  "framework": "react",
+  "language": "javascript",
+  "buildCommand": "npm install && npm run build",
+  "startCommand": "npm start",
+  "domain": "testingdisini",
+  "email": "d.raihan2004@gmail.com",
+  "secretKey": "imuii_f715083474dd4ecfef7200632baf7a4557453907cc90352427f78cc0ba7b8b50",
+  "repoUrl": "https://github.com/Lab-Sisjarkom-IMUII/testingdisini-48c7e586.git"
+}
